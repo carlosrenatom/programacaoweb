@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<signos>
+   <signo>
+      <dataInicio>21/03</dataInicio>
+      <dataFim>20/04</dataFim>
+      <signoNome>Áries</signoNome>
+      <descricao>Iniciativa, coragem e ação. Tende a ser direto, competitivo e impulsivo. Gosta de desafios e de começar coisas novas.</descricao>
+   </signo>
+
+   <signo>
+      <dataInicio>21/04</dataInicio>
+      <dataFim>20/05</dataFim>
+      <signoNome>Touro</signoNome>
+      <descricao>Estabilidade, paciência e constância. Valoriza conforto, segurança e resultados concretos. Pode ser teimoso e muito persistente.</descricao>
+   </signo>
+
+   <signo>
+      <dataInicio>21/05</dataInicio>
+      <dataFim>20/06</dataFim>
+      <signoNome>Gêmeos</signoNome>
+      <descricao>Comunicação, curiosidade e versatilidade. Aprende rápido, gosta de variedade e conversa. Pode oscilar interesses com facilidade.</descricao>
+   </signo>
+
+   <signo>
+      <dataInicio>21/06</dataInicio>
+      <dataFim>22/07</dataFim>
+      <signoNome>Câncer</signoNome>
+      <descricao>Sensibilidade, acolhimento e memória afetiva. Valoriza família e vínculos. Intuitivo, pode se fechar quando se sente inseguro.</descricao>
+   </signo>
+
+   <signo>
+      <dataInicio>23/07</dataInicio>
+      <dataFim>22/08</dataFim>
+      <signoNome>Leão</signoNome>
+      <descricao>Carisma, expressão e liderança. Busca reconhecimento e gosta de brilhar. Generoso, mas pode ser orgulhoso.</descricao>
+   </signo>
+
+   <signo>
+      <dataInicio>23/08</dataInicio>
+      <dataFim>22/09</dataFim>
+      <signoNome>Virgem</signoNome>
+      <descricao>Organização, análise e praticidade. Atenção aos detalhes e foco em melhoria. Pode ser exigente consigo e com os outros.</descricao>
+   </signo>
+
+   <signo>
+      <dataInicio>23/09</dataInicio>
+      <dataFim>22/10</dataFim>
+      <signoNome>Libra</signoNome>
+      <descricao>Equilíbrio, diplomacia e estética. Busca harmonia e boas relações. Pode ter dificuldade em decidir quando há muitas opções.</descricao>
+   </signo>
+
+   <signo>
+      <dataInicio>23/10</dataInicio>
+      <dataFim>21/11</dataFim>
+      <signoNome>Escorpião</signoNome>
+      <descricao>Intensidade, profundidade e transformação. Emocionalmente forte, observa muito e vai a fundo. Pode ser reservado e desconfiado.</descricao>
+   </signo>
+
+   <signo>
+      <dataInicio>22/11</dataInicio>
+      <dataFim>21/12</dataFim>
+      <signoNome>Sagitário</signoNome>
+      <descricao>Expansão, liberdade e otimismo. Gosta de aventuras, aprendizado e movimento. Pode ser impaciente com rotinas e limites.</descricao>
+   </signo>
+
+   <signo>
+      <dataInicio>22/12</dataInicio>
+      <dataFim>20/01</dataFim>
+      <signoNome>Capricórnio</signoNome>
+      <descricao>Disciplina, ambição e responsabilidade. Foco em metas e construção a longo prazo. Pode ser rígido e autocobrador.</descricao>
+   </signo>
+
+   <signo>
+      <dataInicio>21/01</dataInicio>
+      <dataFim>18/02</dataFim>
+      <signoNome>Aquário</signoNome>
+      <descricao>Inovação, independência e ideias. Valoriza liberdade e originalidade. Pode parecer distante, mas pensa no coletivo.</descricao>
+   </signo>
+
+   <signo>
+      <dataInicio>19/02</dataInicio>
+      <dataFim>20/03</dataFim>
+      <signoNome>Peixes</signoNome>
+      <descricao>Empatia, imaginação e sensibilidade. Intuitivo e acolhedor. Pode absorver emoções do ambiente e precisar de limites.</descricao>
+   </signo>
+</signos>
